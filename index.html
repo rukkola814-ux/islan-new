@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Путешествие по Ирландии — Открой Зелёный Остров</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Yeseva+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hero -->
+  <header class="hero" id="hero">
+    <nav class="nav">
+      <a href="#" class="nav__logo">Ireland<span>Travel</span></a>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#about">О путешествии</a></li>
+        <li><a href="#directions">Направления</a></li>
+        <li><a href="#gallery">Галерея</a></li>
+        <li><a href="#route">Маршрут</a></li>
+        <li><a href="#cta" class="nav__btn">Начать</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="hero__content">
+      <p class="overline">Путешествия по Ирландии</p>
+      <h1>Открой Ирландию</h1>
+      <p class="hero__desc">Путешествие по зелёным холмам, древним замкам, уютным пабам и диким побережьям Ирландии.</p>
+      <a href="#cta" class="btn btn--primary">Начать путешествие</a>
+    </div>
+    <div class="hero__img">
+      <img src="hero.jpg" alt="Пейзаж Ирландии" loading="eager">
+    </div>
+  </header>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <p class="overline">О путешествии</p>
+      <h2>Почему именно Ирландия?</h2>
+      <p class="about__text">Ирландия — остров, где древняя история встречается с современной культурой. Бескрайние зелёные просторы, утёсы над Атлантическим океаном, средневековые замки и самобытная музыка создают атмосферу, которую невозможно забыть. Ирландцы славятся своим гостеприемством — здесь каждый путешественник становится другом.</p>
+      <div class="about__grid">
+        <div class="about__card">
+          <div class="about__icon">🌿</div>
+          <h3>Уникальная природа</h3>
+          <p>Зелёные холмы, скалы Мохер, озёра и дикие побережья — природа Ирландии поражает своей первозданной красотой на каждом шагу.</p>
+        </div>
+        <div class="about__card">
+          <div class="about__icon">🏰</div>
+          <h3>Древние замки</h3>
+          <p>Более 30 000 замков и крепостей — от величественного Бларни до руин на побережье. Каждый рассказывает свою историю.</p>
+        </div>
+        <div class="about__card">
+          <div class="about__icon">🎵</div>
+          <h3>Ирландская музыка</h3>
+          <p>Живые выступления в уютных пабах, традиционные мелодии скрипки и балагурина — музыкальная душа Ирландии.</p>
+        </div>
+        <div class="about__card">
+          <div class="about__icon">🤝</div>
+          <h3>Дружелюбные люди</h3>
+          <p>Ирландцы — одни из самых гостеприобных людей в мире. Здесь вас встретят улыбкой и расскажут историю за кружкой пива.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Directions -->
+  <section class="directions" id="directions">
+    <div class="container">
+      <p class="overline">Популярные направления</p>
+      <h2>Куда поехать в Ирландии</h2>
+      <div class="directions__grid">
+        <div class="direction-card">
+          <div class="direction-card__img">
+            <img src="dublin.jpg" alt="Дублин" loading="lazy">
+          </div>
+          <div class="direction-card__body">
+            <h3>Дублин</h3>
+            <p>Столица Ирландии — город литературы, пивоварен и богатой истории. Прогулки по набережной Лиффи, Тринити-колледж и атмосферные пабы.</p>
+          </div>
+        </div>
+        <div class="direction-card">
+          <div class="direction-card__img">
+            <img src="cork.jpg" alt="Корк" loading="lazy">
+          </div>
+          <div class="direction-card__body">
+            <h3>Корк</h3>
+            <p>Второй по величине город, известный английским рынком, виски-дистиллериями и близостью к Каменному кольцу.</p>
+          </div>
+        </div>
+        <div class="direction-card">
+          <div class="direction-card__img">
+            <img src="galway.jpg" alt="Голуэй" loading="lazy">
+          </div>
+          <div class="direction-card__body">
+            <h3>Голуэй</h3>
+            <p>Столица западного побережья. Улицы, украшенные цветами, живая музыка каждый вечер и ворота к Аранским островам.</p>
+          </div>
+        </div>
+        <div class="direction-card">
+          <div class="direction-card__img">
+            <img src="killarney.jpg" alt="Килларни" loading="lazy">
+          </div>
+          <div class="direction-card__body">
+            <h3>Килларни</h3>
+            <p>Жемчужина национального парка. Озёра, древние дубравы и начало легендарного Кольца Керри.</p>
+          </div>
+        </div>
+        <div class="direction-card">
+          <div class="direction-card__img">
+            <img src="belfast.jpg" alt="Белфаст" loading="lazy">
+          </div>
+          <div class="direction-card__body">
+            <h3>Белфаст</h3>
+            <p>Город с мощной историей. Верфь «Титаника», пабы с традиционной кухней и ворота к Гигантской Дороге.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <p class="overline">Галерея</p>
+      <h2>Красота Ирландии в фотографиях</h2>
+    </div>
+    <div class="gallery__grid">
+      <div class="gallery__item gallery__item--wide">
+        <img src="cliffs-sunset.jpg" alt="Скалы Мохер на закате" loading="lazy">
+      </div>
+      <div class="gallery__item">
+        <img src="blarney-castle.jpg" alt="Замок Бларни" loading="lazy">
+      </div>
+      <div class="gallery__item">
+        <img src="ring-of-kerry.jpg" alt="Кольцо Керри" loading="lazy">
+      </div>
+      <div class="gallery__item">
+        <img src="irish-pub.jpg" alt="Ирландский паб" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Route -->
+  <section class="route" id="route">
+    <div class="container">
+      <p class="overline">Маршрут путешествия</p>
+      <h2>Как будет проходить поездка</h2>
+      <div class="route__timeline">
+        <div class="route__step">
+          <div class="route__number">01</div>
+          <div class="route__content">
+            <h3>Знакомство с Дублином</h3>
+            <p>Прибытие в столицу. Прогулка по Тринити-колледжу, библиотека Килл Мейн, обед в традиционном пабе и вечер на набережной Лиффи.</p>
+          </div>
+        </div>
+        <div class="route__step">
+          <div class="route__number">02</div>
+          <div class="route__content">
+            <h3>Замки и легенды</h3>
+            <p>Экскурсия в замок Бларни — поцелуйте камень ораторства. Затем — древние руины и зелёные луга вокруг.</p>
+          </div>
+        </div>
+        <div class="route__step">
+          <div class="route__number">03</div>
+          <div class="route__content">
+            <h3>Скалы Мохер</h3>
+            <p>Поездка к одним из самых высоких морских утёсов Европы. Незабываемые виды Атлантического океана и зелёных долин.</p>
+          </div>
+        </div>
+        <div class="route__step">
+          <div class="route__number">04</div>
+          <div class="route__content">
+            <h3>Дегустация виски</h3>
+            <p>Визит на виски-дистиллерию. Узнайте, как создают знаменитый ирландский виски, и попробуйте лучшие сорта.</p>
+          </div>
+        </div>
+        <div class="route__step">
+          <div class="route__number">05</div>
+          <div class="route__content">
+            <h3>Вечер с живой музыкой</h3>
+            <p>Настоящий ирландский вечер в пабе. Живая скрипка, балагурина, крафтовое пиво и атмосфера, которую невозможно повторить.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="cta">
+    <div class="cta__bg">
+      <img src="hero.jpg" alt="" loading="lazy">
+    </div>
+    <div class="cta__content">
+      <h2>Готовы к приключению?</h2>
+      <p>Ирландия ждёт вас. Зелёные холмы, древние замки и незабываемые впечатления — всё это начинается с одного шага.</p>
+      <a href="#" class="btn btn--primary btn--lg">Начать путешествие</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="#" class="footer__logo">Ireland<span>Travel</span></a>
+        <p class="footer__copy">&copy; 2026 Ireland Travel. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
